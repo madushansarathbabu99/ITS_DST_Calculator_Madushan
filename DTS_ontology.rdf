@@ -1,0 +1,1382 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://example.org/DTS_ontology.owl#"
+     xml:base="http://example.org/DTS_ontology.owl"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://example.org/DTS_ontology.owl"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#hasHint -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/DTS_ontology.owl#hasHint">
+        <rdfs:domain rdf:resource="http://example.org/DTS_ontology.owl#ProblemQuestion"/>
+        <rdfs:range rdf:resource="http://example.org/DTS_ontology.owl#Hint"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#hasKnownQuantity -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/DTS_ontology.owl#hasKnownQuantity">
+        <rdfs:domain rdf:resource="http://example.org/DTS_ontology.owl#Problem"/>
+        <rdfs:range rdf:resource="http://example.org/DTS_ontology.owl#Quantity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#hasUnknownQuantity -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/DTS_ontology.owl#hasUnknownQuantity">
+        <rdfs:domain rdf:resource="http://example.org/DTS_ontology.owl#Problem"/>
+        <rdfs:range rdf:resource="http://example.org/DTS_ontology.owl#Quantity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#testsProblem -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/DTS_ontology.owl#testsProblem">
+        <rdfs:domain rdf:resource="http://example.org/DTS_ontology.owl#ProblemQuestion"/>
+        <rdfs:range rdf:resource="http://example.org/DTS_ontology.owl#Problem"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#usesFormula -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/DTS_ontology.owl#usesFormula">
+        <rdfs:domain rdf:resource="http://example.org/DTS_ontology.owl#Problem"/>
+        <rdfs:range rdf:resource="http://example.org/DTS_ontology.owl#Formula"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#difficultyLevel -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/DTS_ontology.owl#difficultyLevel">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#hasAnswerUnitText -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/DTS_ontology.owl#hasAnswerUnitText">
+        <rdfs:domain rdf:resource="http://example.org/DTS_ontology.owl#ProblemQuestion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#hasAnswerValue -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/DTS_ontology.owl#hasAnswerValue">
+        <rdfs:domain rdf:resource="http://example.org/DTS_ontology.owl#ProblemQuestion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#hasFormulaText -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/DTS_ontology.owl#hasFormulaText">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#hasHintLevel -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/DTS_ontology.owl#hasHintLevel">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#hasHintOrder -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/DTS_ontology.owl#hasHintOrder">
+        <rdfs:domain rdf:resource="http://example.org/DTS_ontology.owl#Hint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#hasHintText -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/DTS_ontology.owl#hasHintText">
+        <rdfs:domain rdf:resource="http://example.org/DTS_ontology.owl#Hint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#hasHintType -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/DTS_ontology.owl#hasHintType">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#hasNumericValue -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/DTS_ontology.owl#hasNumericValue">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#hasQuestionText -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/DTS_ontology.owl#hasQuestionText">
+        <rdfs:domain rdf:resource="http://example.org/DTS_ontology.owl#ProblemQuestion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#hasUnit -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/DTS_ontology.owl#hasUnit">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#hasWorkedExample -->
+
+    <owl:DatatypeProperty rdf:about="http://example.org/DTS_ontology.owl#hasWorkedExample">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Distance -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#Distance">
+        <rdfs:subClassOf rdf:resource="http://example.org/DTS_ontology.owl#Quantity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#DistanceFormula -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#DistanceFormula">
+        <rdfs:subClassOf rdf:resource="http://example.org/DTS_ontology.owl#Formula"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#DistanceProblem -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#DistanceProblem">
+        <rdfs:subClassOf rdf:resource="http://example.org/DTS_ontology.owl#Problem"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#EasyQuestion -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#EasyQuestion">
+        <rdfs:subClassOf rdf:resource="http://example.org/DTS_ontology.owl#ProblemQuestion"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Formula -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#Formula">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#HardQuestion -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#HardQuestion">
+        <rdfs:subClassOf rdf:resource="http://example.org/DTS_ontology.owl#ProblemQuestion"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Hint -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#Hint">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Level1Hint -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#Level1Hint">
+        <rdfs:subClassOf rdf:resource="http://example.org/DTS_ontology.owl#Hint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Level2Hint -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#Level2Hint">
+        <rdfs:subClassOf rdf:resource="http://example.org/DTS_ontology.owl#Hint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Level3Hint -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#Level3Hint">
+        <rdfs:subClassOf rdf:resource="http://example.org/DTS_ontology.owl#Hint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#MediumQuestion -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#MediumQuestion">
+        <rdfs:subClassOf rdf:resource="http://example.org/DTS_ontology.owl#ProblemQuestion"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Problem -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#Problem">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#ProblemQuestion -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#ProblemQuestion">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Quantity -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#Quantity">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Speed -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#Speed">
+        <rdfs:subClassOf rdf:resource="http://example.org/DTS_ontology.owl#Quantity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#SpeedFormula -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#SpeedFormula">
+        <rdfs:subClassOf rdf:resource="http://example.org/DTS_ontology.owl#Formula"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#SpeedProblem -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#SpeedProblem">
+        <rdfs:subClassOf rdf:resource="http://example.org/DTS_ontology.owl#Problem"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Time -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#Time">
+        <rdfs:subClassOf rdf:resource="http://example.org/DTS_ontology.owl#Quantity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#TimeFormula -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#TimeFormula">
+        <rdfs:subClassOf rdf:resource="http://example.org/DTS_ontology.owl#Formula"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#TimeProblem -->
+
+    <owl:Class rdf:about="http://example.org/DTS_ontology.owl#TimeProblem">
+        <rdfs:subClassOf rdf:resource="http://example.org/DTS_ontology.owl#Problem"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P1">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#DistanceProblem"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P1_speed"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P1_time"/>
+        <hasUnknownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P1_unknown"/>
+        <usesFormula rdf:resource="http://example.org/DTS_ontology.owl#distance_formula"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P10 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P10">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#DistanceProblem"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P10_speed"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P10_time"/>
+        <hasUnknownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P10_unknown"/>
+        <usesFormula rdf:resource="http://example.org/DTS_ontology.owl#distance_formula"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P10_speed -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P10_speed">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Speed"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</hasNumericValue>
+        <hasUnit>km/h</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P10_time -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P10_time">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Time"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2.5</hasNumericValue>
+        <hasUnit>h</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P10_unknown -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P10_unknown">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Distance"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</hasNumericValue>
+        <hasUnit>Distance</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P1_speed -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P1_speed">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Speed"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</hasNumericValue>
+        <hasUnit>km/h</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P1_time -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P1_time">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Time"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasNumericValue>
+        <hasUnit>h</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P1_unknown -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P1_unknown">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Distance"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</hasNumericValue>
+        <hasUnit>Distance</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P2">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#SpeedProblem"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P2_distance"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P2_time"/>
+        <hasUnknownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P2_unknown"/>
+        <usesFormula rdf:resource="http://example.org/DTS_ontology.owl#speed_formula"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P2_distance -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P2_distance">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Distance"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</hasNumericValue>
+        <hasUnit>km</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P2_time -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P2_time">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Time"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasNumericValue>
+        <hasUnit>h</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P2_unknown -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P2_unknown">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Speed"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</hasNumericValue>
+        <hasUnit>Speed</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P3 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P3">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#TimeProblem"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P3_distance"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P3_speed"/>
+        <hasUnknownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P3_unknown"/>
+        <usesFormula rdf:resource="http://example.org/DTS_ontology.owl#time_formula"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P3_distance -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P3_distance">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Distance"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">90</hasNumericValue>
+        <hasUnit>km</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P3_speed -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P3_speed">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Speed"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">45</hasNumericValue>
+        <hasUnit>km/h</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P3_unknown -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P3_unknown">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Time"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</hasNumericValue>
+        <hasUnit>Time</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P4 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P4">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#DistanceProblem"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P4_speed"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P4_time"/>
+        <hasUnknownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P4_unknown"/>
+        <usesFormula rdf:resource="http://example.org/DTS_ontology.owl#distance_formula"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P4_speed -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P4_speed">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Speed"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</hasNumericValue>
+        <hasUnit>km/h</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P4_time -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P4_time">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Time"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.5</hasNumericValue>
+        <hasUnit>h</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P4_unknown -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P4_unknown">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Distance"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</hasNumericValue>
+        <hasUnit>Distance</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P5 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P5">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#TimeProblem"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P5_distance"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P5_speed"/>
+        <hasUnknownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P5_unknown"/>
+        <usesFormula rdf:resource="http://example.org/DTS_ontology.owl#time_formula"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P5_distance -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P5_distance">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Distance"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</hasNumericValue>
+        <hasUnit>km</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P5_speed -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P5_speed">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Speed"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</hasNumericValue>
+        <hasUnit>km/h</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P5_unknown -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P5_unknown">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Time"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</hasNumericValue>
+        <hasUnit>Time</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P6 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P6">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#SpeedProblem"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P6_distance"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P6_time"/>
+        <hasUnknownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P6_unknown"/>
+        <usesFormula rdf:resource="http://example.org/DTS_ontology.owl#speed_formula"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P6_distance -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P6_distance">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Distance"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">75</hasNumericValue>
+        <hasUnit>km</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P6_time -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P6_time">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Time"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.5</hasNumericValue>
+        <hasUnit>h</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P6_unknown -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P6_unknown">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Speed"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</hasNumericValue>
+        <hasUnit>Speed</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P7 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P7">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#DistanceProblem"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P7_speed"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P7_time"/>
+        <hasUnknownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P7_unknown"/>
+        <usesFormula rdf:resource="http://example.org/DTS_ontology.owl#distance_formula"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P7_speed -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P7_speed">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Speed"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">90</hasNumericValue>
+        <hasUnit>km/h</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P7_time -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P7_time">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Time"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</hasNumericValue>
+        <hasUnit>h</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P7_unknown -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P7_unknown">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Distance"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</hasNumericValue>
+        <hasUnit>Distance</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P8 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P8">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#TimeProblem"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P8_distance"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P8_speed"/>
+        <hasUnknownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P8_unknown"/>
+        <usesFormula rdf:resource="http://example.org/DTS_ontology.owl#time_formula"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P8_distance -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P8_distance">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Distance"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">180</hasNumericValue>
+        <hasUnit>km</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P8_speed -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P8_speed">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Speed"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</hasNumericValue>
+        <hasUnit>km/h</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P8_unknown -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P8_unknown">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Time"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</hasNumericValue>
+        <hasUnit>Time</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P9 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P9">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#SpeedProblem"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P9_distance"/>
+        <hasKnownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P9_time"/>
+        <hasUnknownQuantity rdf:resource="http://example.org/DTS_ontology.owl#P9_unknown"/>
+        <usesFormula rdf:resource="http://example.org/DTS_ontology.owl#speed_formula"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P9_distance -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P9_distance">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Distance"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">210</hasNumericValue>
+        <hasUnit>km</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P9_time -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P9_time">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Time"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasNumericValue>
+        <hasUnit>h</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#P9_unknown -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#P9_unknown">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Speed"/>
+        <hasNumericValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</hasNumericValue>
+        <hasUnit>Speed</hasUnit>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q1">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#EasyQuestion"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q1_Hint1"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q1_Hint2"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q1_Hint3"/>
+        <testsProblem rdf:resource="http://example.org/DTS_ontology.owl#P1"/>
+        <difficultyLevel>Easy</difficultyLevel>
+        <hasAnswerUnitText>km</hasAnswerUnitText>
+        <hasAnswerValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</hasAnswerValue>
+        <hasQuestionText>A car travels at 60 km/h for 2 hours. What is the distance?</hasQuestionText>
+        <hasWorkedExample>Step 1: Use the formula Distance = Speed × Time
+Step 2: Substitute the values: 60 × 2
+Step 3: Distance = 120 km</hasWorkedExample>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q10 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q10">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#HardQuestion"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q10_Hint1"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q10_Hint2"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q10_Hint3"/>
+        <testsProblem rdf:resource="http://example.org/DTS_ontology.owl#P10"/>
+        <difficultyLevel>Hard</difficultyLevel>
+        <hasAnswerUnitText>km</hasAnswerUnitText>
+        <hasAnswerValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">250</hasAnswerValue>
+        <hasQuestionText>A vehicle travels at 100 km/h for 2.5 hours. What distance does it cover?</hasQuestionText>
+        <hasWorkedExample>Step 1: Use the formula Distance = Speed × Time
+Step 2: Substitute the values: 100 × 2.5
+Step 3: Distance = 250 km</hasWorkedExample>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q10_Hint1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q10_Hint1">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level1Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintOrder>
+        <hasHintText>Recall the known values: Speed = 100 km/h, Time = 2.5 h</hasHintText>
+        <hasHintType>known_values</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q10_Hint2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q10_Hint2">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level2Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintOrder>
+        <hasHintText>Use the formula: distance = speed × time</hasHintText>
+        <hasHintType>formula</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q10_Hint3 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q10_Hint3">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level3Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintOrder>
+        <hasHintText>Substitute the values:
+Speed = 100 km/h
+Time = 2.5 h</hasHintText>
+        <hasHintType>substitution</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q1_Hint1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q1_Hint1">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level1Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintOrder>
+        <hasHintText>Recall the known values: Speed = 60 km/h, Time = 2 h</hasHintText>
+        <hasHintType>known_values</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q1_Hint2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q1_Hint2">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level2Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintOrder>
+        <hasHintText>Use the formula: distance = speed × time</hasHintText>
+        <hasHintType>formula</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q1_Hint3 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q1_Hint3">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level3Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintOrder>
+        <hasHintText>Substitute the values:
+Speed = 60 km/h
+Time = 2 h</hasHintText>
+        <hasHintType>substitution</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q2">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#EasyQuestion"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q2_Hint1"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q2_Hint2"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q2_Hint3"/>
+        <testsProblem rdf:resource="http://example.org/DTS_ontology.owl#P2"/>
+        <difficultyLevel>Easy</difficultyLevel>
+        <hasAnswerUnitText>km/h</hasAnswerUnitText>
+        <hasAnswerValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</hasAnswerValue>
+        <hasQuestionText>A vehicle travels 150 km in 3 hours. What is its speed?</hasQuestionText>
+        <hasWorkedExample>Step 1: Use the formula Speed = Distance ÷ Time
+Step 2: Substitute the values: 150 ÷ 3
+Step 3: Speed = 50 km/h</hasWorkedExample>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q2_Hint1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q2_Hint1">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level1Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintOrder>
+        <hasHintText>Recall the known values: Distance = 150 km, Time = 3 h</hasHintText>
+        <hasHintType>known_values</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q2_Hint2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q2_Hint2">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level2Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintOrder>
+        <hasHintText>Use the formula: speed = distance ÷ time</hasHintText>
+        <hasHintType>formula</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q2_Hint3 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q2_Hint3">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level3Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintOrder>
+        <hasHintText>Substitute the values:
+Distance = 150 km
+Time = 3 h</hasHintText>
+        <hasHintType>substitution</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q3 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q3">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#EasyQuestion"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q3_Hint1"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q3_Hint2"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q3_Hint3"/>
+        <testsProblem rdf:resource="http://example.org/DTS_ontology.owl#P3"/>
+        <difficultyLevel>Easy</difficultyLevel>
+        <hasAnswerUnitText>hours</hasAnswerUnitText>
+        <hasAnswerValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasAnswerValue>
+        <hasQuestionText>A car travels 90 km at 45 km/h. How long does it take?</hasQuestionText>
+        <hasWorkedExample>Step 1: Use the formula Time = Distance ÷ Speed
+Step 2: Substitute the values: 90 ÷ 45
+Step 3: Time = 2 hours</hasWorkedExample>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q3_Hint1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q3_Hint1">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level1Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintOrder>
+        <hasHintText>Recall the known values: Distance = 90 km, Speed = 45 km/h</hasHintText>
+        <hasHintType>known_values</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q3_Hint2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q3_Hint2">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level2Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintOrder>
+        <hasHintText>Use the formula: time = distance ÷ speed</hasHintText>
+        <hasHintType>formula</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q3_Hint3 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q3_Hint3">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level3Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintOrder>
+        <hasHintText>Substitute the values:
+Distance = 90 km
+Speed = 45 km/h</hasHintText>
+        <hasHintType>substitution</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q4 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q4">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#MediumQuestion"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q4_Hint1"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q4_Hint2"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q4_Hint3"/>
+        <testsProblem rdf:resource="http://example.org/DTS_ontology.owl#P4"/>
+        <difficultyLevel>Medium</difficultyLevel>
+        <hasAnswerUnitText>km</hasAnswerUnitText>
+        <hasAnswerValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</hasAnswerValue>
+        <hasQuestionText>A train travels at 80 km/h for 1.5 hours. What is the distance?</hasQuestionText>
+        <hasWorkedExample>Step 1: Use the formula Distance = Speed × Time
+Step 2: Substitute the values: 80 × 1.5
+Step 3: Distance = 120 km</hasWorkedExample>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q4_Hint1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q4_Hint1">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level1Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintOrder>
+        <hasHintText>Recall the known values: Speed = 80 km/h, Time = 1.5 h</hasHintText>
+        <hasHintType>known_values</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q4_Hint2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q4_Hint2">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level2Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintOrder>
+        <hasHintText>Use the formula: distance = speed × time</hasHintText>
+        <hasHintType>formula</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q4_Hint3 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q4_Hint3">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level3Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintOrder>
+        <hasHintText>Substitute the values:
+Speed = 80 km/h
+Time = 1.5 h</hasHintText>
+        <hasHintType>substitution</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q5 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q5">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#MediumQuestion"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q5_Hint1"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q5_Hint2"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q5_Hint3"/>
+        <testsProblem rdf:resource="http://example.org/DTS_ontology.owl#P5"/>
+        <difficultyLevel>Medium</difficultyLevel>
+        <hasAnswerUnitText>hours</hasAnswerUnitText>
+        <hasAnswerValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasAnswerValue>
+        <hasQuestionText>A car travels 200 km at a speed of 100 km/h. How long is the journey?</hasQuestionText>
+        <hasWorkedExample>Step 1: Use the formula Time = Distance ÷ Speed
+Step 2: Substitute the values: 200 ÷ 100
+Step 3: Time = 2 hours</hasWorkedExample>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q5_Hint1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q5_Hint1">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level1Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintOrder>
+        <hasHintText>Recall the known values: Distance = 200 km, Speed = 100 km/h</hasHintText>
+        <hasHintType>known_values</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q5_Hint2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q5_Hint2">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level2Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintOrder>
+        <hasHintText>Use the formula: time = distance ÷ speed</hasHintText>
+        <hasHintType>formula</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q5_Hint3 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q5_Hint3">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level3Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintOrder>
+        <hasHintText>Substitute the values:
+Distance = 200 km
+Speed = 100 km/h</hasHintText>
+        <hasHintType>substitution</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q6 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q6">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#MediumQuestion"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q6_Hint1"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q6_Hint2"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q6_Hint3"/>
+        <testsProblem rdf:resource="http://example.org/DTS_ontology.owl#P6"/>
+        <difficultyLevel>Medium</difficultyLevel>
+        <hasAnswerUnitText>km/h</hasAnswerUnitText>
+        <hasAnswerValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</hasAnswerValue>
+        <hasQuestionText>A cyclist covers 75 km in 1.5 hours. What is the average speed?</hasQuestionText>
+        <hasWorkedExample>Step 1: Use the formula Speed = Distance ÷ Time
+Step 2: Substitute the values: 75 ÷ 1.5
+Step 3: Speed = 50 km/h</hasWorkedExample>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q6_Hint1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q6_Hint1">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level1Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintOrder>
+        <hasHintText>Recall the known values: Distance = 75 km, Time = 1.5 h</hasHintText>
+        <hasHintType>known_values</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q6_Hint2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q6_Hint2">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level2Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintOrder>
+        <hasHintText>Use the formula: speed = distance ÷ time</hasHintText>
+        <hasHintType>formula</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q6_Hint3 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q6_Hint3">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level3Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintOrder>
+        <hasHintText>Substitute the values:
+Distance = 75 km
+Time = 1.5 h</hasHintText>
+        <hasHintType>substitution</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q7 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q7">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#HardQuestion"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q7_Hint1"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q7_Hint2"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q7_Hint3"/>
+        <testsProblem rdf:resource="http://example.org/DTS_ontology.owl#P7"/>
+        <difficultyLevel>Hard</difficultyLevel>
+        <hasAnswerUnitText>km</hasAnswerUnitText>
+        <hasAnswerValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">360</hasAnswerValue>
+        <hasQuestionText>A bus travels at 90 km/h for 4 hours. What distance is travelled?</hasQuestionText>
+        <hasWorkedExample>Step 1: Use the formula Distance = Speed × Time
+Step 2: Substitute the values: 90 × 4
+Step 3: Distance = 360 km</hasWorkedExample>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q7_Hint1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q7_Hint1">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level1Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintOrder>
+        <hasHintText>Recall the known values: Speed = 90 km/h, Time = 4 h</hasHintText>
+        <hasHintType>known_values</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q7_Hint2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q7_Hint2">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level2Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintOrder>
+        <hasHintText>Use the formula: distance = speed × time</hasHintText>
+        <hasHintType>formula</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q7_Hint3 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q7_Hint3">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level3Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintOrder>
+        <hasHintText>Substitute the values:
+Speed = 90 km/h
+Time = 4 h</hasHintText>
+        <hasHintType>substitution</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q8 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q8">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#HardQuestion"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q8_Hint1"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q8_Hint2"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q8_Hint3"/>
+        <testsProblem rdf:resource="http://example.org/DTS_ontology.owl#P8"/>
+        <difficultyLevel>Hard</difficultyLevel>
+        <hasAnswerUnitText>hours</hasAnswerUnitText>
+        <hasAnswerValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasAnswerValue>
+        <hasQuestionText>A car travels 180 km at 60 km/h. What is the travel time?</hasQuestionText>
+        <hasWorkedExample>Step 1: Use the formula Time = Distance ÷ Speed
+Step 2: Substitute the values: 180 ÷ 60
+Step 3: Time = 3 hours</hasWorkedExample>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q8_Hint1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q8_Hint1">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level1Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintOrder>
+        <hasHintText>Recall the known values: Distance = 180 km, Speed = 60 km/h</hasHintText>
+        <hasHintType>known_values</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q8_Hint2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q8_Hint2">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level2Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintOrder>
+        <hasHintText>Use the formula: time = distance ÷ speed</hasHintText>
+        <hasHintType>formula</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q8_Hint3 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q8_Hint3">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level3Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintOrder>
+        <hasHintText>Substitute the values:
+Distance = 180 km
+Speed = 60 km/h</hasHintText>
+        <hasHintType>substitution</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q9 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q9">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#HardQuestion"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q9_Hint1"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q9_Hint2"/>
+        <hasHint rdf:resource="http://example.org/DTS_ontology.owl#Q9_Hint3"/>
+        <testsProblem rdf:resource="http://example.org/DTS_ontology.owl#P9"/>
+        <difficultyLevel>Hard</difficultyLevel>
+        <hasAnswerUnitText>km/h</hasAnswerUnitText>
+        <hasAnswerValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">70</hasAnswerValue>
+        <hasQuestionText>A van travels 210 km in 3 hours. What is its speed?</hasQuestionText>
+        <hasWorkedExample>Step 1: Use the formula Speed = Distance ÷ Time
+Step 2: Substitute the values: 210 ÷ 3
+Step 3: Speed = 70 km/h</hasWorkedExample>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q9_Hint1 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q9_Hint1">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level1Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hasHintOrder>
+        <hasHintText>Recall the known values: Distance = 210 km, Time = 3 h</hasHintText>
+        <hasHintType>known_values</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q9_Hint2 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q9_Hint2">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level2Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hasHintOrder>
+        <hasHintText>Use the formula: speed = distance ÷ time</hasHintText>
+        <hasHintType>formula</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#Q9_Hint3 -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#Q9_Hint3">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#Level3Hint"/>
+        <hasHintLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintLevel>
+        <hasHintOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hasHintOrder>
+        <hasHintText>Substitute the values:
+Distance = 210 km
+Time = 3 h</hasHintText>
+        <hasHintType>substitution</hasHintType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#distance_formula -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#distance_formula">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#DistanceFormula"/>
+        <hasFormulaText>distance = speed × time</hasFormulaText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#speed_formula -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#speed_formula">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#SpeedFormula"/>
+        <hasFormulaText>speed = distance ÷ time</hasFormulaText>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/DTS_ontology.owl#time_formula -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/DTS_ontology.owl#time_formula">
+        <rdf:type rdf:resource="http://example.org/DTS_ontology.owl#TimeFormula"/>
+        <hasFormulaText>time = distance ÷ speed</hasFormulaText>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
